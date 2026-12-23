@@ -3,19 +3,22 @@
 <head>
 <meta charset="utf-8">
 <script>
-// Deep links (/work/<slug>, /products/<slug>) load the same page; pin relative assets to the site root.
-(function () { var p = location.pathname, m = p.match(/^(.*?\/)(work|products)\/[^/]+\/?$/), r = m ? m[1] : p.replace(/[^/]*$/, ''); window.__ROOT = r; if (m) document.write('<base href="' + r + '">') })()
+// Case studies sit one folder down; pin relative assets to the site root. `js` hides the plain text version of the page unless the script fails to load.
+(function () { var p = location.pathname, m = p.match(/^(.*?\/)(work|projects|products)\/[^/]+\/?$/), r = m ? m[1] : p.replace(/[^/]*$/, ''); window.__ROOT = r; if (m) document.write('<base href="' + r + '">')
+var h = document.documentElement; h.classList.add('js'); addEventListener('error', function (e) { if (e.target.tagName === 'SCRIPT') h.classList.remove('js') }, true) })()
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Mitrevia Technologies</title>
-<meta name="description" content="Mitrevia Technologies Private Limited builds, ships and looks after websites, apps and online stores: development, DevOps, search, design and monthly care from one team of two.">
+<title>Mitrevia Technologies: websites, apps and online stores</title>
+<link rel="canonical" href="https://mitrevia.com/">
+<meta name="description" content="We design, build and look after websites, apps and online stores for growing businesses. A design and engineering company from India, working worldwide.">
 <meta name="theme-color" content="#05070c">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mitrevia Technologies Private Limited">
 <meta property="og:title" content="Mitrevia Technologies: software that earns its keep">
-<meta property="og:description" content="We design, build and look after websites, apps and online stores for growing businesses.">
-<meta property="og:image" content="og.jpg">
+<meta property="og:url" content="https://mitrevia.com/">
+<meta property="og:description" content="We design, build and look after websites, apps and online stores for growing businesses. A design and engineering company from India, working worldwide.">
+<meta property="og:image" content="https://mitrevia.com/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -32,17 +35,20 @@
   @keyframes b-up { from { transform: translateY(120%) } } @keyframes b-upa { from { transform: translateX(-.3em) translateY(120%) rotate(180deg) } }
   @keyframes b-name { to { clip-path: inset(0 0 100% 0); transform: translateY(-14px) } }
   @media (prefers-reduced-motion: reduce) { #boot svg, #boot circle, #boot p, #boot p span { animation: none !important } }
-  noscript p { font: 17px/1.6 system-ui; padding: 40px; max-width: 640px }
+  .js .st { display: none } html { background: #05070c }
+  .st { max-width: 720px; margin: 0 auto; padding: 28px 24px 80px; color: #f3eee3; font: 18px/1.6 system-ui, sans-serif } .st a { color: #c9a86a } .st nav { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-bottom: 48px }
+  .st h1, .st h2, .st h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 400; line-height: 1.1 } .st h1 { font-size: 46px } .st h2 { font-size: 34px; margin-top: 56px } .st h3 { font-size: 25px; margin-bottom: 0 }
+  .st label { display: block; margin: 14px 0 } .st input, .st textarea { display: block; width: 100%; box-sizing: border-box; padding: 10px; font: inherit }
 </style>
-  <script type="module" crossorigin src="./assets/index-Cnd0gC9A.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C59kYJgd.css">
+  <script type="module" crossorigin src="/assets/index-CZ0B21pk.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-HYRAVY8k.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mitrevia.com/#company","name":"Mitrevia Technologies","legalName":"Mitrevia Technologies Private Limited","url":"https://mitrevia.com/","logo":"https://mitrevia.com/favicon.svg","image":"https://mitrevia.com/og.jpg","description":"We design, build and look after websites, apps and online stores for growing businesses. A design and engineering company from India, working worldwide.","address":{"@type":"PostalAddress","addressCountry":"IN"},"areaServed":"Worldwide","knowsAbout":["Brand identity","Interface design","Motion","Websites & e-commerce","Android & iOS apps","Integrations","AWS, Azure & Google Cloud","CI/CD pipelines","Docker & Kubernetes","Monitoring, security & backups","Technical SEO","Content structure","AI search (AEO/GEO)","Security updates","Speed & uptime","Monthly improvements"]},{"@type":"WebSite","name":"Mitrevia Technologies","url":"https://mitrevia.com/","publisher":{"@id":"https://mitrevia.com/#company"}}]}</script>
 </head>
 <body>
 <div id="boot" role="status" aria-label="Loading Mitrevia">
   <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/><circle cx="50" cy="50" r="44"/></svg>
   <p aria-hidden="true"><span style="--i:0">M</span><span style="--i:1">I</span><span style="--i:2">T</span><span style="--i:3">R</span><span style="--i:4">E</span><span style="--i:5">V</span><span style="--i:6">I</span><span style="--i:7" class=a>V</span></p>
 </div>
-<div id="root"></div>
-<noscript><p>Mitrevia Technologies Private Limited builds websites, apps and online stores. Please turn on JavaScript to see the site and send an enquiry.</p></noscript>
+<div id="root"><div class="st"><nav><a href="/">Mitrevia</a><a href="/about">About</a><a href="/services">Services</a><a href="/projects">Projects</a><a href="/process">Process</a><a href="/faq">Questions</a><a href="/contact">Contact</a></nav><main><h1>Software that earns its keep.</h1><p>We design, build and look after websites, apps and online stores for growing businesses. A design and engineering company from India, working worldwide.</p><h2>Designed like a brand. Engineered like infrastructure.</h2><p>Mitrevia Technologies is a design and engineering company from India. We make websites, apps and online stores for businesses that care how they are seen, and then we run them: the servers, the updates, the search rankings. Most firms do one half. We were built to do both.</p><ul><li>1 team of 2 members, from first sketch to the last server</li><li>5 disciplines, one conversation</li><li>100% of the code is yours</li></ul><h2>Services</h2><h3>Design</h3><p>Brands and interfaces with a point of view.</p><ul><li>Brand identity</li><li>Interface design</li><li>Motion</li></ul><h3>Development</h3><p>Websites, apps and stores, built to last.</p><ul><li>Websites &amp; e-commerce</li><li>Android &amp; iOS apps</li><li>Integrations</li></ul><h3>DevOps</h3><p>Infrastructure you never have to think about.</p><ul><li>AWS, Azure &amp; Google Cloud</li><li>CI/CD pipelines</li><li>Docker &amp; Kubernetes</li><li>Monitoring, security &amp; backups</li></ul><h3>Search</h3><p>Found on Google. Cited by AI.</p><ul><li>Technical SEO</li><li>Content structure</li><li>AI search (AEO/GEO)</li></ul><h3>Care</h3><p>The work continues after launch.</p><ul><li>Security updates</li><li>Speed &amp; uptime</li><li>Monthly improvements</li></ul><h2>Projects</h2><h3><a href="/projects/pocket-of-joy">Pocket of Joy</a></h3><p>A gifting house in Kanpur, delivering across India. An online house for brass, copper and silver gifts.</p><h3><a href="/projects/bluelizer">Bluelizer</a></h3><p>Voltage stabilizers, made in Lucknow. An online store that shows what a steady 230 volts is worth.</p><h3><a href="/projects/navyadrishti">Navyadrishti</a></h3><p>A counselling practice in Lucknow, online and in person. A quiet place online to ask for help, in English or Hindi.</p><h2>Process</h2><p>Four steps. No surprises.</p><h3>Discover (Week 1)</h3><p>We learn your business and goals. You get a written scope, a timeline and a fixed price.</p><h3>Design (Weeks 1–2)</h3><p>Wireframes, then a clickable prototype. Nothing is built until you approve it.</p><h3>Build (Weeks 2–8)</h3><p>Design and engineering in parallel, with a live preview every Friday.</p><h3>Launch (Launch day)</h3><p>Released without downtime, with monitoring, backups and analytics in place.</p><h2>Questions, answered plainly.</h2><h3>How long will it take?</h3><p>A focused website usually takes 4 to 8 weeks; apps and stores take longer. You’ll get a dated timeline before we start, and a working link every Friday.</p><h3>Who owns the website?</h3><p>You do. The code, the designs, the domain and every account are in your name from day one.</p><h3>Can you redesign or fix a site someone else built?</h3><p>Yes. We start with an audit of the code, the server and your search rankings, then fix what’s urgent before anything else.</p><h3>What happens after launch?</h3><p>On a care plan, we monitor the site around the clock, keep backups, apply security updates and make small changes each month.</p><h3>Will my site show up on Google, and in ChatGPT?</h3><p>Search is built in from the first page, not added later: fast loading, clean structure and content written to be found and quoted.</p><h3>Do you work with businesses outside India?</h3><p>Yes. We work remotely with clients anywhere, and every week starts with a clear plan and ends with visible progress.</p><h3>What do you need from me to start?</h3><p>A short call about your business and your goals. Content and photos can come later; we’ll tell you exactly what’s needed and when.</p><h3>Do you build mobile apps as well?</h3><p>Yes: Android and iOS, often from one codebase alongside the website, so everything stays in step.</p><h2>The door is open.</h2><p>Tell us what you’re building. We reply within one working day.</p><form action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="17c64347-622c-4bd4-ba38-0cb98103d348"><input type="hidden" name="subject" value="Website enquiry"><label>Name <input name="Name" required></label><label>Email <input type="email" name="email" required></label><label>Tell us about the project <textarea name="Project" rows="4"></textarea></label><button>Send enquiry</button></form></main><footer><p>© Mitrevia Technologies Private Limited</p></footer></div></div>
 </body>
 </html>

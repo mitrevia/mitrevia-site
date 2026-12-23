@@ -1,0 +1,30 @@
+# Mitrevia Technologies
+
+> We design, build and look after websites, apps and online stores for growing businesses. A design and engineering company from India, working worldwide.
+
+Mitrevia Technologies is a design and engineering company from India. We make websites, apps and online stores for businesses that care how they are seen, and then we run them: the servers, the updates, the search rankings. Most firms do one half. We were built to do both.
+
+## Services
+- Design: Brands and interfaces with a point of view. Brand identity, Interface design, Motion.
+- Development: Websites, apps and stores, built to last. Websites & e-commerce, Android & iOS apps, Integrations.
+- DevOps: Infrastructure you never have to think about. AWS, Azure & Google Cloud, CI/CD pipelines, Docker & Kubernetes, Monitoring, security & backups.
+- Search: Found on Google. Cited by AI. Technical SEO, Content structure, AI search (AEO/GEO).
+- Care: The work continues after launch. Security updates, Speed & uptime, Monthly improvements.
+
+## Projects
+- [Pocket of Joy](https://mitrevia.com/projects/pocket-of-joy): An online house for brass, copper and silver gifts.
+- [Bluelizer](https://mitrevia.com/projects/bluelizer): An online store that shows what a steady 230 volts is worth.
+- [Navyadrishti](https://mitrevia.com/projects/navyadrishti): A quiet place online to ask for help, in English or Hindi.
+
+## Questions
+- How long will it take? A focused website usually takes 4 to 8 weeks; apps and stores take longer. You’ll get a dated timeline before we start, and a working link every Friday.
+- Who owns the website? You do. The code, the designs, the domain and every account are in your name from day one.
+- Can you redesign or fix a site someone else built? Yes. We start with an audit of the code, the server and your search rankings, then fix what’s urgent before anything else.
+- What happens after launch? On a care plan, we monitor the site around the clock, keep backups, apply security updates and make small changes each month.
+- Will my site show up on Google, and in ChatGPT? Search is built in from the first page, not added later: fast loading, clean structure and content written to be found and quoted.
+- Do you work with businesses outside India? Yes. We work remotely with clients anywhere, and every week starts with a clear plan and ends with visible progress.
+- What do you need from me to start? A short call about your business and your goals. Content and photos can come later; we’ll tell you exactly what’s needed and when.
+- Do you build mobile apps as well? Yes: Android and iOS, often from one codebase alongside the website, so everything stays in step.
+
+## Contact
+- [Tell us what you’re building. We reply within one working day.](https://mitrevia.com/contact)

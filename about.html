@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+// Case studies sit one folder down; pin relative assets to the site root. `js` hides the plain text version of the page unless the script fails to load.
+(function () { var p = location.pathname, m = p.match(/^(.*?\/)(work|projects|products)\/[^/]+\/?$/), r = m ? m[1] : p.replace(/[^/]*$/, ''); window.__ROOT = r; if (m) document.write('<base href="' + r + '">')
+var h = document.documentElement; h.classList.add('js'); addEventListener('error', function (e) { if (e.target.tagName === 'SCRIPT') h.classList.remove('js') }, true) })()
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>About | Mitrevia Technologies</title>
+<link rel="canonical" href="https://mitrevia.com/about">
+<meta name="description" content="A design and engineering company from India: a team of two that makes websites, apps and online stores, and then runs them.">
+<meta name="theme-color" content="#05070c">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mitrevia Technologies Private Limited">
+<meta property="og:title" content="About | Mitrevia Technologies">
+<meta property="og:url" content="https://mitrevia.com/about">
+<meta property="og:description" content="A design and engineering company from India: a team of two that makes websites, apps and online stores, and then runs them.">
+<meta property="og:image" content="https://mitrevia.com/og/about.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  /* Loader: the outer ring of the jewel is drawn around the name, then undraws itself before the headline rises. */
+  #boot { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; background: #05070c; color: #f3eee3; --e: cubic-bezier(.16, 1, .3, 1); animation: b-out 1.2s 1.45s var(--e) forwards }
+  @keyframes b-out { 60% { background: rgba(5, 7, 12, 0) } to { background: rgba(5, 7, 12, 0); visibility: hidden } }
+  #boot svg { grid-area: 1 / 1; width: min(52vh, 74vw); overflow: visible; transform: rotate(-90deg); }
+  #boot circle { fill: none; stroke: #c9a86a; stroke-width: .5; stroke-dasharray: 302; animation: b-draw 1.4s var(--e) both, b-undraw .9s 1.4s var(--e) forwards } #boot circle + circle { stroke: #f3eee3; stroke-width: .16; animation-delay: .12s, 1.46s }
+  @keyframes b-draw { from { stroke-dashoffset: 302 } }
+  @keyframes b-undraw { to { stroke-dashoffset: -302 } }
+  #boot p { grid-area: 1 / 1; margin: 0; font: 500 clamp(24px, 2.4vw, 36px)/1 "Cormorant Garamond", Georgia, serif; letter-spacing: .3em; margin-right: -.3em; overflow: hidden; padding: .1em 0; animation: b-name .6s 1.35s var(--e) forwards }
+  #boot p span { display: inline-block; animation: b-up 1.2s calc(var(--i) * .04s) var(--e) both } #boot p .a { transform: translateX(-.3em) rotate(180deg); animation-name: b-upa }
+  @keyframes b-up { from { transform: translateY(120%) } } @keyframes b-upa { from { transform: translateX(-.3em) translateY(120%) rotate(180deg) } }
+  @keyframes b-name { to { clip-path: inset(0 0 100% 0); transform: translateY(-14px) } }
+  @media (prefers-reduced-motion: reduce) { #boot svg, #boot circle, #boot p, #boot p span { animation: none !important } }
+  .js .st { display: none } html { background: #05070c }
+  .st { max-width: 720px; margin: 0 auto; padding: 28px 24px 80px; color: #f3eee3; font: 18px/1.6 system-ui, sans-serif } .st a { color: #c9a86a } .st nav { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-bottom: 48px }
+  .st h1, .st h2, .st h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 400; line-height: 1.1 } .st h1 { font-size: 46px } .st h2 { font-size: 34px; margin-top: 56px } .st h3 { font-size: 25px; margin-bottom: 0 }
+  .st label { display: block; margin: 14px 0 } .st input, .st textarea { display: block; width: 100%; box-sizing: border-box; padding: 10px; font: inherit }
+</style>
+  <script type="module" crossorigin src="/assets/index-CZ0B21pk.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-HYRAVY8k.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mitrevia.com/#company","name":"Mitrevia Technologies","legalName":"Mitrevia Technologies Private Limited","url":"https://mitrevia.com/","logo":"https://mitrevia.com/favicon.svg","image":"https://mitrevia.com/og.jpg","description":"We design, build and look after websites, apps and online stores for growing businesses. A design and engineering company from India, working worldwide.","address":{"@type":"PostalAddress","addressCountry":"IN"},"areaServed":"Worldwide","knowsAbout":["Brand identity","Interface design","Motion","Websites & e-commerce","Android & iOS apps","Integrations","AWS, Azure & Google Cloud","CI/CD pipelines","Docker & Kubernetes","Monitoring, security & backups","Technical SEO","Content structure","AI search (AEO/GEO)","Security updates","Speed & uptime","Monthly improvements"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mitrevia.com/"},{"@type":"ListItem","position":2,"name":"About","item":"https://mitrevia.com/about"}]}]}</script>
+</head>
+<body>
+<div id="boot" role="status" aria-label="Loading Mitrevia">
+  <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/><circle cx="50" cy="50" r="44"/></svg>
+  <p aria-hidden="true"><span style="--i:0">M</span><span style="--i:1">I</span><span style="--i:2">T</span><span style="--i:3">R</span><span style="--i:4">E</span><span style="--i:5">V</span><span style="--i:6">I</span><span style="--i:7" class=a>V</span></p>
+</div>
+<div id="root"><div class="st"><nav><a href="/">Mitrevia</a><a href="/about">About</a><a href="/services">Services</a><a href="/projects">Projects</a><a href="/process">Process</a><a href="/faq">Questions</a><a href="/contact">Contact</a></nav><main><h1>Designed like a brand. Engineered like infrastructure.</h1><p>Mitrevia Technologies is a design and engineering company from India. We make websites, apps and online stores for businesses that care how they are seen, and then we run them: the servers, the updates, the search rankings. Most firms do one half. We were built to do both.</p><ul><li>1 team of 2 members, from first sketch to the last server</li><li>5 disciplines, one conversation</li><li>100% of the code is yours</li></ul></main><footer><p>© Mitrevia Technologies Private Limited</p></footer></div></div>
+</body>
+</html>
